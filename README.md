@@ -6,7 +6,7 @@ The pipeline extracts data from 9 source CSVs, loads it into a "raw" schema in a
 
 ---
 
-### 🏁 Project Goal
+### Project Goal
 
 The goal was to build a data warehouse that answers key business questions:
 * Who are our best customers?
@@ -15,7 +15,7 @@ The goal was to build a data warehouse that answers key business questions:
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 * **Language:** Python
 * **Data Source:** Olist E-commerce Dataset (from Kaggle)
@@ -25,7 +25,7 @@ The goal was to build a data warehouse that answers key business questions:
 
 ---
 
-### 📁 Repository Structure
+### Repository Structure
 .    
 ├── data/ (Source CSV files - not uploaded)     
 ├── sql/     
@@ -38,7 +38,7 @@ The goal was to build a data warehouse that answers key business questions:
 
 ---
 
-### 🚀 How to Run
+### How to Run
 
 1.  **Prerequisites:**
     * Python 3.x
@@ -69,7 +69,7 @@ The goal was to build a data warehouse that answers key business questions:
 
 ---
 
-### 🌟 Future Work
+### Future Work
 
 * [ ] Orchestration (Apache Airflow): Integrate Apache Airflow to create a formal DAG (Directed Acyclic Graph). This will automate the entire pipeline, schedule it to run daily, and handle error retries and logging.
 
