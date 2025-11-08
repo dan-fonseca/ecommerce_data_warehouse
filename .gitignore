@@ -1,0 +1,10 @@
+config.py
+
+data/
+*.csv
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
