@@ -83,7 +83,7 @@ The goal was to build a data warehouse that answers key business questions:
 
 * [ ] Incremental Loading: Modify the load_raw_data.py script to load data incrementally instead of using if_exists='replace'. This would involve checking for the latest data (e.g., by date) and only loading new or updated records, which is a much more efficient, real-world pattern.
 
-* [ ] Cloud Deployment: Migrate the local project to a cloud provider. For example, using GCP (Google Cloud Platform):  
-* Data Source -> Store CSVs in a Google Cloud Storage (GCS) bucket.
-* Data Warehouse -> Load data into BigQuery (GCP's serverless data warehouse) or use Cloud SQL for PostgreSQL.
-* Airflow -> Cloud Composer (GCP's managed Airflow service).
+* [ ] Cloud Deployment: Migrate the local project to AWS (Amazon Web Services): 
+* Data Source -> Store CSVs in an S3 bucket. 
+* Data Warehouse -> Load data into Redshift (AWS's data warehouse) or use RDS for PostgreSQL. 
+* Airflow -> MWAA (Managed Workflows for Apache Airflow). 
